@@ -17,11 +17,20 @@ import { SeriesFilterBar, type SeriesFilterItem } from "./SeriesFilterBar";
 import { FilterIcon } from "./icons/FilterIcon";
 import { RefreshIcon } from "./icons/RefreshIcon";
 import { SortTriangleIcon } from "./icons/SortTriangleIcon";
-import { isSummerTheme } from "./pageTheme";
+import { isSummerTheme, isWinterTheme } from "./pageTheme";
 import { FallingLeaves } from "./FallingLeaves";
+import { FallingSnow } from "./FallingSnow";
 import bgAutumnForest from "@/imports/bg-autumn-forest.webp";
+import bgWinterGarden from "@/imports/bg-winter-garden.webp";
 
 type SortMode = "off" | "asc" | "desc";
+
+const seasonalBackground = isWinterTheme ? bgWinterGarden : isSummerTheme ? bgAutumnForest : null;
+const pageThemeClass = isWinterTheme
+  ? "theme-winter bg-[#0A1522]"
+  : isSummerTheme
+    ? "theme-summer bg-[#141008]"
+    : "bg-[#030610]";
 
 function mapOwnedCards(data: AlbumResponse): CardDef[] {
   return data.cards
@@ -314,12 +323,12 @@ export default function App() {
   }, []);
 
   return (
-    <div className={`min-h-screen relative ${isSummerTheme ? "theme-summer bg-[#141008]" : "bg-[#030610]"}`}>
-      {isSummerTheme ? (
+    <div className={`min-h-screen relative ${pageThemeClass}`}>
+      {seasonalBackground ? (
         <>
           <div
             className="fixed inset-0 pointer-events-none bg-cover bg-center bg-no-repeat"
-            style={{ backgroundImage: `url(${bgAutumnForest})` }}
+            style={{ backgroundImage: `url(${seasonalBackground})` }}
             aria-hidden
           />
           <div
@@ -330,7 +339,8 @@ export default function App() {
             }}
             aria-hidden
           />
-          <FallingLeaves />
+          {isSummerTheme && <FallingLeaves />}
+          {isWinterTheme && <FallingSnow />}
         </>
       ) : (
         <>

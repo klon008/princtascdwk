@@ -1,0 +1,31 @@
+.falling-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.falling-snowflake {
+  position: absolute;
+  top: -5px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #eaf5ff;
+  animation: winter-snow-fall linear infinite;
+}
+
+@keyframes winter-snow-fall {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(var(--snow-drift), calc(100vh + 5px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .falling-snow {
+    display: none;
+  }
+}

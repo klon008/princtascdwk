@@ -1,9 +1,6 @@
-/**
- * Page atmosphere theme.
- * Flip to `"cosmic"` after the summer event to restore the default vault look.
- */
-export type PageTheme = "cosmic" | "summer";
+export type PageTheme = "cosmic" | "summer" | "winter";
 
-export const PAGE_THEME: PageTheme = "summer";
+export const PAGE_THEME = "winter" as PageTheme;
 
 export const isSummerTheme = PAGE_THEME === "summer";
+export const isWinterTheme = PAGE_THEME === "winter";
