@@ -128,6 +128,26 @@ import kronkHalloween2026Img from "@/imports/kronk_halloween_2026.webp";
 import hunchbackHalloween2026Img from "@/imports/hunchback_halloween_2026.webp";
 import mauiHalloween2026Img from "@/imports/maui_halloween_2026.webp";
 import filHalloween2026Img from "@/imports/fil_halloween_2026.webp";
+import liloNy2026Img from "@/imports/lilo_ny2026.webp";
+import ariRapuNy2026Img from "@/imports/ari_rapu_ny2026.webp";
+import megHercNy2026Img from "@/imports/meg_herc_ny2026.webp";
+import febNy2026Img from "@/imports/feb_ny2026.webp";
+import annaNy2026Img from "@/imports/anna_ny2026.webp";
+import tarzanNy2026Img from "@/imports/tarzan_ny2026.webp";
+import baymaxNy2026Img from "@/imports/baymax_ny2026.webp";
+import helenParrNy2026Img from "@/imports/helen_parr_ny2026.webp";
+import jasmineNy2026Img from "@/imports/jasmine_ny2026.webp";
+import moanaTuiNy2026Img from "@/imports/moana_tui_ny2026.webp";
+import shankNy2026Img from "@/imports/shank_ny2026.webp";
+import isabellaNy2026Img from "@/imports/isabella_ny2026.webp";
+import kidaMiloNy2026Img from "@/imports/kida_milo_ny2026.webp";
+import elsaOlafNy2026Img from "@/imports/elsa_olaf_ny2026.webp";
+import tianaNy2026Img from "@/imports/tiana_ny2026.webp";
+import kuskoNy2026Img from "@/imports/kusko_ny2026.webp";
+import marshmellowNy2026Img from "@/imports/marshmellow_ny2026.webp";
+import tinkerbellNy2026Img from "@/imports/tinkerbell_ny2026.webp";
+import mulanNy2026Img from "@/imports/mulan_ny2026.webp";
+import disgustNy2026Img from "@/imports/disgust_ny2026.webp";
 // series-pack:generated:imports:end
 
 export interface CatalogEntry {
@@ -272,6 +292,26 @@ export const CATALOG_ORDER: string[] = [
   "hunchback_halloween_2026",
   "maui_halloween_2026",
   "fil_halloween_2026",
+  "lilo_ny2026",
+  "ari_rapu_ny2026",
+  "meg_herc_ny2026",
+  "feb_ny2026",
+  "anna_ny2026",
+  "tarzan_ny2026",
+  "baymax_ny2026",
+  "helen_parr_ny2026",
+  "jasmine_ny2026",
+  "moana_tui_ny2026",
+  "shank_ny2026",
+  "isabella_ny2026",
+  "kida_milo_ny2026",
+  "elsa_olaf_ny2026",
+  "tiana_ny2026",
+  "kusko_ny2026",
+  "marshmellow_ny2026",
+  "tinkerbell_ny2026",
+  "mulan_ny2026",
+  "disgust_ny2026",
 // series-pack:generated:order:end
 ];
 
@@ -405,6 +445,26 @@ const PORTRAITS: Record<string, string> = {
   "hunchback_halloween_2026": hunchbackHalloween2026Img,
   "maui_halloween_2026": mauiHalloween2026Img,
   "fil_halloween_2026": filHalloween2026Img,
+  "lilo_ny2026": liloNy2026Img,
+  "ari_rapu_ny2026": ariRapuNy2026Img,
+  "meg_herc_ny2026": megHercNy2026Img,
+  "feb_ny2026": febNy2026Img,
+  "anna_ny2026": annaNy2026Img,
+  "tarzan_ny2026": tarzanNy2026Img,
+  "baymax_ny2026": baymaxNy2026Img,
+  "helen_parr_ny2026": helenParrNy2026Img,
+  "jasmine_ny2026": jasmineNy2026Img,
+  "moana_tui_ny2026": moanaTuiNy2026Img,
+  "shank_ny2026": shankNy2026Img,
+  "isabella_ny2026": isabellaNy2026Img,
+  "kida_milo_ny2026": kidaMiloNy2026Img,
+  "elsa_olaf_ny2026": elsaOlafNy2026Img,
+  "tiana_ny2026": tianaNy2026Img,
+  "kusko_ny2026": kuskoNy2026Img,
+  "marshmellow_ny2026": marshmellowNy2026Img,
+  "tinkerbell_ny2026": tinkerbellNy2026Img,
+  "mulan_ny2026": mulanNy2026Img,
+  "disgust_ny2026": disgustNy2026Img,
 // series-pack:generated:portraits:end
 };
 
@@ -538,6 +598,26 @@ const NAMES: Record<string, string> = {
   "hunchback_halloween_2026": "Жуткий Горбун",
   "maui_halloween_2026": "Жуткий Мауи",
   "fil_halloween_2026": "Жуткий Фил",
+  "lilo_ny2026": "Лило НГ26",
+  "ari_rapu_ny2026": "Ари и Рапунцель НГ26",
+  "meg_herc_ny2026": "Мег и Геркулес НГ26",
+  "feb_ny2026": "Феб НГ26",
+  "anna_ny2026": "Анна НГ26",
+  "tarzan_ny2026": "Тарзан НГ26",
+  "baymax_ny2026": "Беймакс НГ26",
+  "helen_parr_ny2026": "Хелен Парр НГ26",
+  "jasmine_ny2026": "Жасмин НГ26",
+  "moana_tui_ny2026": "Туи и Моана НГ26",
+  "shank_ny2026": "Шэнк НГ26",
+  "isabella_ny2026": "Изабелла НГ26",
+  "kida_milo_ny2026": "Майло и Кида НГ26",
+  "elsa_olaf_ny2026": "Эльза и Олаф НГ26",
+  "tiana_ny2026": "Тиана НГ26",
+  "kusko_ny2026": "Куско НГ26",
+  "marshmellow_ny2026": "Маршмеллоу НГ26",
+  "tinkerbell_ny2026": "Динь-Динь НГ26",
+  "mulan_ny2026": "Мулан НГ26",
+  "disgust_ny2026": "Брезгливость НГ26",
 // series-pack:generated:names:end
 };
 
@@ -672,6 +752,26 @@ const RARITIES: Record<string, RarityKey> = {
   "hunchback_halloween_2026": "uncommon",
   "maui_halloween_2026": "common",
   "fil_halloween_2026": "uncommon",
+  "lilo_ny2026": "common",
+  "ari_rapu_ny2026": "uncommon",
+  "meg_herc_ny2026": "rare",
+  "feb_ny2026": "uncommon",
+  "anna_ny2026": "epic",
+  "tarzan_ny2026": "uncommon",
+  "baymax_ny2026": "uncommon",
+  "helen_parr_ny2026": "common",
+  "jasmine_ny2026": "mythic",
+  "moana_tui_ny2026": "rare",
+  "shank_ny2026": "epic",
+  "isabella_ny2026": "common",
+  "kida_milo_ny2026": "legendary",
+  "elsa_olaf_ny2026": "epic",
+  "tiana_ny2026": "legendary",
+  "kusko_ny2026": "common",
+  "marshmellow_ny2026": "common",
+  "tinkerbell_ny2026": "common",
+  "mulan_ny2026": "uncommon",
+  "disgust_ny2026": "rare",
 // series-pack:generated:rarities:end
 };
 
@@ -748,6 +848,26 @@ const SERIES_OF: Record<string, string> = {
   "hunchback_halloween_2026": "halloween_2026",
   "maui_halloween_2026": "halloween_2026",
   "fil_halloween_2026": "halloween_2026",
+  "lilo_ny2026": "new_year_2026",
+  "ari_rapu_ny2026": "new_year_2026",
+  "meg_herc_ny2026": "new_year_2026",
+  "feb_ny2026": "new_year_2026",
+  "anna_ny2026": "new_year_2026",
+  "tarzan_ny2026": "new_year_2026",
+  "baymax_ny2026": "new_year_2026",
+  "helen_parr_ny2026": "new_year_2026",
+  "jasmine_ny2026": "new_year_2026",
+  "moana_tui_ny2026": "new_year_2026",
+  "shank_ny2026": "new_year_2026",
+  "isabella_ny2026": "new_year_2026",
+  "kida_milo_ny2026": "new_year_2026",
+  "elsa_olaf_ny2026": "new_year_2026",
+  "tiana_ny2026": "new_year_2026",
+  "kusko_ny2026": "new_year_2026",
+  "marshmellow_ny2026": "new_year_2026",
+  "tinkerbell_ny2026": "new_year_2026",
+  "mulan_ny2026": "new_year_2026",
+  "disgust_ny2026": "new_year_2026",
 // series-pack:generated:seriesOf:end
 };
 
