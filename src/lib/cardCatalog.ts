@@ -128,26 +128,26 @@ import kronkHalloween2026Img from "@/imports/kronk_halloween_2026.webp";
 import hunchbackHalloween2026Img from "@/imports/hunchback_halloween_2026.webp";
 import mauiHalloween2026Img from "@/imports/maui_halloween_2026.webp";
 import filHalloween2026Img from "@/imports/fil_halloween_2026.webp";
-import liloNy2026Img from "@/imports/lilo_ny2026.webp";
-import ariRapuNy2026Img from "@/imports/ari_rapu_ny2026.webp";
-import megHercNy2026Img from "@/imports/meg_herc_ny2026.webp";
-import febNy2026Img from "@/imports/feb_ny2026.webp";
-import annaNy2026Img from "@/imports/anna_ny2026.webp";
-import tarzanNy2026Img from "@/imports/tarzan_ny2026.webp";
-import baymaxNy2026Img from "@/imports/baymax_ny2026.webp";
-import helenParrNy2026Img from "@/imports/helen_parr_ny2026.webp";
-import jasmineNy2026Img from "@/imports/jasmine_ny2026.webp";
-import moanaTuiNy2026Img from "@/imports/moana_tui_ny2026.webp";
-import shankNy2026Img from "@/imports/shank_ny2026.webp";
-import isabellaNy2026Img from "@/imports/isabella_ny2026.webp";
-import kidaMiloNy2026Img from "@/imports/kida_milo_ny2026.webp";
-import elsaOlafNy2026Img from "@/imports/elsa_olaf_ny2026.webp";
-import tianaNy2026Img from "@/imports/tiana_ny2026.webp";
-import kuskoNy2026Img from "@/imports/kusko_ny2026.webp";
-import marshmellowNy2026Img from "@/imports/marshmellow_ny2026.webp";
-import tinkerbellNy2026Img from "@/imports/tinkerbell_ny2026.webp";
-import mulanNy2026Img from "@/imports/mulan_ny2026.webp";
-import disgustNy2026Img from "@/imports/disgust_ny2026.webp";
+import liloNy2027Img from "@/imports/lilo_ny2027.webp";
+import ariRapuNy2027Img from "@/imports/ari_rapu_ny2027.webp";
+import megHercNy2027Img from "@/imports/meg_herc_ny2027.webp";
+import febNy2027Img from "@/imports/feb_ny2027.webp";
+import annaNy2027Img from "@/imports/anna_ny2027.webp";
+import tarzanNy2027Img from "@/imports/tarzan_ny2027.webp";
+import baymaxNy2027Img from "@/imports/baymax_ny2027.webp";
+import helenParrNy2027Img from "@/imports/helen_parr_ny2027.webp";
+import jasmineNy2027Img from "@/imports/jasmine_ny2027.webp";
+import moanaTuiNy2027Img from "@/imports/moana_tui_ny2027.webp";
+import shankNy2027Img from "@/imports/shank_ny2027.webp";
+import isabellaNy2027Img from "@/imports/isabella_ny2027.webp";
+import kidaMiloNy2027Img from "@/imports/kida_milo_ny2027.webp";
+import elsaOlafNy2027Img from "@/imports/elsa_olaf_ny2027.webp";
+import tianaNy2027Img from "@/imports/tiana_ny2027.webp";
+import kuskoNy2027Img from "@/imports/kusko_ny2027.webp";
+import marshmellowNy2027Img from "@/imports/marshmellow_ny2027.webp";
+import tinkerbellNy2027Img from "@/imports/tinkerbell_ny2027.webp";
+import mulanNy2027Img from "@/imports/mulan_ny2027.webp";
+import disgustNy2027Img from "@/imports/disgust_ny2027.webp";
 // series-pack:generated:imports:end
 
 export interface CatalogEntry {
@@ -292,26 +292,26 @@ export const CATALOG_ORDER: string[] = [
   "hunchback_halloween_2026",
   "maui_halloween_2026",
   "fil_halloween_2026",
-  "lilo_ny2026",
-  "ari_rapu_ny2026",
-  "meg_herc_ny2026",
-  "feb_ny2026",
-  "anna_ny2026",
-  "tarzan_ny2026",
-  "baymax_ny2026",
-  "helen_parr_ny2026",
-  "jasmine_ny2026",
-  "moana_tui_ny2026",
-  "shank_ny2026",
-  "isabella_ny2026",
-  "kida_milo_ny2026",
-  "elsa_olaf_ny2026",
-  "tiana_ny2026",
-  "kusko_ny2026",
-  "marshmellow_ny2026",
-  "tinkerbell_ny2026",
-  "mulan_ny2026",
-  "disgust_ny2026",
+  "lilo_ny2027",
+  "ari_rapu_ny2027",
+  "meg_herc_ny2027",
+  "feb_ny2027",
+  "anna_ny2027",
+  "tarzan_ny2027",
+  "baymax_ny2027",
+  "helen_parr_ny2027",
+  "jasmine_ny2027",
+  "moana_tui_ny2027",
+  "shank_ny2027",
+  "isabella_ny2027",
+  "kida_milo_ny2027",
+  "elsa_olaf_ny2027",
+  "tiana_ny2027",
+  "kusko_ny2027",
+  "marshmellow_ny2027",
+  "tinkerbell_ny2027",
+  "mulan_ny2027",
+  "disgust_ny2027",
 // series-pack:generated:order:end
 ];
 
@@ -445,26 +445,26 @@ const PORTRAITS: Record<string, string> = {
   "hunchback_halloween_2026": hunchbackHalloween2026Img,
   "maui_halloween_2026": mauiHalloween2026Img,
   "fil_halloween_2026": filHalloween2026Img,
-  "lilo_ny2026": liloNy2026Img,
-  "ari_rapu_ny2026": ariRapuNy2026Img,
-  "meg_herc_ny2026": megHercNy2026Img,
-  "feb_ny2026": febNy2026Img,
-  "anna_ny2026": annaNy2026Img,
-  "tarzan_ny2026": tarzanNy2026Img,
-  "baymax_ny2026": baymaxNy2026Img,
-  "helen_parr_ny2026": helenParrNy2026Img,
-  "jasmine_ny2026": jasmineNy2026Img,
-  "moana_tui_ny2026": moanaTuiNy2026Img,
-  "shank_ny2026": shankNy2026Img,
-  "isabella_ny2026": isabellaNy2026Img,
-  "kida_milo_ny2026": kidaMiloNy2026Img,
-  "elsa_olaf_ny2026": elsaOlafNy2026Img,
-  "tiana_ny2026": tianaNy2026Img,
-  "kusko_ny2026": kuskoNy2026Img,
-  "marshmellow_ny2026": marshmellowNy2026Img,
-  "tinkerbell_ny2026": tinkerbellNy2026Img,
-  "mulan_ny2026": mulanNy2026Img,
-  "disgust_ny2026": disgustNy2026Img,
+  "lilo_ny2027": liloNy2027Img,
+  "ari_rapu_ny2027": ariRapuNy2027Img,
+  "meg_herc_ny2027": megHercNy2027Img,
+  "feb_ny2027": febNy2027Img,
+  "anna_ny2027": annaNy2027Img,
+  "tarzan_ny2027": tarzanNy2027Img,
+  "baymax_ny2027": baymaxNy2027Img,
+  "helen_parr_ny2027": helenParrNy2027Img,
+  "jasmine_ny2027": jasmineNy2027Img,
+  "moana_tui_ny2027": moanaTuiNy2027Img,
+  "shank_ny2027": shankNy2027Img,
+  "isabella_ny2027": isabellaNy2027Img,
+  "kida_milo_ny2027": kidaMiloNy2027Img,
+  "elsa_olaf_ny2027": elsaOlafNy2027Img,
+  "tiana_ny2027": tianaNy2027Img,
+  "kusko_ny2027": kuskoNy2027Img,
+  "marshmellow_ny2027": marshmellowNy2027Img,
+  "tinkerbell_ny2027": tinkerbellNy2027Img,
+  "mulan_ny2027": mulanNy2027Img,
+  "disgust_ny2027": disgustNy2027Img,
 // series-pack:generated:portraits:end
 };
 
@@ -598,26 +598,26 @@ const NAMES: Record<string, string> = {
   "hunchback_halloween_2026": "Жуткий Горбун",
   "maui_halloween_2026": "Жуткий Мауи",
   "fil_halloween_2026": "Жуткий Фил",
-  "lilo_ny2026": "Лило НГ26",
-  "ari_rapu_ny2026": "Ари и Рапунцель НГ26",
-  "meg_herc_ny2026": "Мег и Геркулес НГ26",
-  "feb_ny2026": "Феб НГ26",
-  "anna_ny2026": "Анна НГ26",
-  "tarzan_ny2026": "Тарзан НГ26",
-  "baymax_ny2026": "Беймакс НГ26",
-  "helen_parr_ny2026": "Хелен Парр НГ26",
-  "jasmine_ny2026": "Жасмин НГ26",
-  "moana_tui_ny2026": "Туи и Моана НГ26",
-  "shank_ny2026": "Шэнк НГ26",
-  "isabella_ny2026": "Изабелла НГ26",
-  "kida_milo_ny2026": "Майло и Кида НГ26",
-  "elsa_olaf_ny2026": "Эльза и Олаф НГ26",
-  "tiana_ny2026": "Тиана НГ26",
-  "kusko_ny2026": "Куско НГ26",
-  "marshmellow_ny2026": "Маршмеллоу НГ26",
-  "tinkerbell_ny2026": "Динь-Динь НГ26",
-  "mulan_ny2026": "Мулан НГ26",
-  "disgust_ny2026": "Брезгливость НГ26",
+  "lilo_ny2027": "Лило НГ27",
+  "ari_rapu_ny2027": "Ари и Рапунцель НГ27",
+  "meg_herc_ny2027": "Мег и Геркулес НГ27",
+  "feb_ny2027": "Феб НГ27",
+  "anna_ny2027": "Анна НГ27",
+  "tarzan_ny2027": "Тарзан НГ27",
+  "baymax_ny2027": "Беймакс НГ27",
+  "helen_parr_ny2027": "Хелен Парр НГ27",
+  "jasmine_ny2027": "Жасмин НГ27",
+  "moana_tui_ny2027": "Туи и Моана НГ27",
+  "shank_ny2027": "Шэнк НГ27",
+  "isabella_ny2027": "Изабелла НГ27",
+  "kida_milo_ny2027": "Майло и Кида НГ27",
+  "elsa_olaf_ny2027": "Эльза и Олаф НГ27",
+  "tiana_ny2027": "Тиана НГ27",
+  "kusko_ny2027": "Куско НГ27",
+  "marshmellow_ny2027": "Маршмеллоу НГ27",
+  "tinkerbell_ny2027": "Динь-Динь НГ27",
+  "mulan_ny2027": "Мулан НГ27",
+  "disgust_ny2027": "Брезгливость НГ27",
 // series-pack:generated:names:end
 };
 
@@ -752,26 +752,26 @@ const RARITIES: Record<string, RarityKey> = {
   "hunchback_halloween_2026": "uncommon",
   "maui_halloween_2026": "common",
   "fil_halloween_2026": "uncommon",
-  "lilo_ny2026": "common",
-  "ari_rapu_ny2026": "uncommon",
-  "meg_herc_ny2026": "rare",
-  "feb_ny2026": "uncommon",
-  "anna_ny2026": "epic",
-  "tarzan_ny2026": "uncommon",
-  "baymax_ny2026": "uncommon",
-  "helen_parr_ny2026": "common",
-  "jasmine_ny2026": "mythic",
-  "moana_tui_ny2026": "rare",
-  "shank_ny2026": "epic",
-  "isabella_ny2026": "common",
-  "kida_milo_ny2026": "legendary",
-  "elsa_olaf_ny2026": "epic",
-  "tiana_ny2026": "legendary",
-  "kusko_ny2026": "common",
-  "marshmellow_ny2026": "common",
-  "tinkerbell_ny2026": "common",
-  "mulan_ny2026": "uncommon",
-  "disgust_ny2026": "rare",
+  "lilo_ny2027": "common",
+  "ari_rapu_ny2027": "uncommon",
+  "meg_herc_ny2027": "rare",
+  "feb_ny2027": "uncommon",
+  "anna_ny2027": "epic",
+  "tarzan_ny2027": "uncommon",
+  "baymax_ny2027": "uncommon",
+  "helen_parr_ny2027": "common",
+  "jasmine_ny2027": "mythic",
+  "moana_tui_ny2027": "rare",
+  "shank_ny2027": "epic",
+  "isabella_ny2027": "common",
+  "kida_milo_ny2027": "legendary",
+  "elsa_olaf_ny2027": "epic",
+  "tiana_ny2027": "legendary",
+  "kusko_ny2027": "common",
+  "marshmellow_ny2027": "common",
+  "tinkerbell_ny2027": "common",
+  "mulan_ny2027": "uncommon",
+  "disgust_ny2027": "rare",
 // series-pack:generated:rarities:end
 };
 
@@ -848,26 +848,26 @@ const SERIES_OF: Record<string, string> = {
   "hunchback_halloween_2026": "halloween_2026",
   "maui_halloween_2026": "halloween_2026",
   "fil_halloween_2026": "halloween_2026",
-  "lilo_ny2026": "new_year_2026",
-  "ari_rapu_ny2026": "new_year_2026",
-  "meg_herc_ny2026": "new_year_2026",
-  "feb_ny2026": "new_year_2026",
-  "anna_ny2026": "new_year_2026",
-  "tarzan_ny2026": "new_year_2026",
-  "baymax_ny2026": "new_year_2026",
-  "helen_parr_ny2026": "new_year_2026",
-  "jasmine_ny2026": "new_year_2026",
-  "moana_tui_ny2026": "new_year_2026",
-  "shank_ny2026": "new_year_2026",
-  "isabella_ny2026": "new_year_2026",
-  "kida_milo_ny2026": "new_year_2026",
-  "elsa_olaf_ny2026": "new_year_2026",
-  "tiana_ny2026": "new_year_2026",
-  "kusko_ny2026": "new_year_2026",
-  "marshmellow_ny2026": "new_year_2026",
-  "tinkerbell_ny2026": "new_year_2026",
-  "mulan_ny2026": "new_year_2026",
-  "disgust_ny2026": "new_year_2026",
+  "lilo_ny2027": "new_year_2027",
+  "ari_rapu_ny2027": "new_year_2027",
+  "meg_herc_ny2027": "new_year_2027",
+  "feb_ny2027": "new_year_2027",
+  "anna_ny2027": "new_year_2027",
+  "tarzan_ny2027": "new_year_2027",
+  "baymax_ny2027": "new_year_2027",
+  "helen_parr_ny2027": "new_year_2027",
+  "jasmine_ny2027": "new_year_2027",
+  "moana_tui_ny2027": "new_year_2027",
+  "shank_ny2027": "new_year_2027",
+  "isabella_ny2027": "new_year_2027",
+  "kida_milo_ny2027": "new_year_2027",
+  "elsa_olaf_ny2027": "new_year_2027",
+  "tiana_ny2027": "new_year_2027",
+  "kusko_ny2027": "new_year_2027",
+  "marshmellow_ny2027": "new_year_2027",
+  "tinkerbell_ny2027": "new_year_2027",
+  "mulan_ny2027": "new_year_2027",
+  "disgust_ny2027": "new_year_2027",
 // series-pack:generated:seriesOf:end
 };
 

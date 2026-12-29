@@ -43,11 +43,11 @@ export const SERIES: Record<SeriesId, SeriesMeta> = {
     cardBackId: "card-back-halloween_2026",
     boosterLabel: "Серия «Жуткий и пугающий» · Тираж № 001",
   },
-  "new_year_2026": {
-    id: "new_year_2026",
-    name: "Новогодний 2026",
-    cardBackId: "card-back-new_year_2026",
-    boosterLabel: "Серия «Новогодний 2026» · Тираж № 010",
+  "new_year_2027": {
+    id: "new_year_2027",
+    name: "Новогодний 2027",
+    cardBackId: "card-back-new_year_2027",
+    boosterLabel: "Серия «Новогодний 2027» · Тираж № 010",
   },
 // series-pack:generated:series:end
 };
